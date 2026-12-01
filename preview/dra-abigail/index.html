@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dra. Abigail Díaz Briceño · Ginecóloga en Mérida</title>
+<meta name="description" content="Propuesta de diseño de WD Studio para la Dra. Abigail Díaz Briceño, ginecóloga y obstetra en Mérida, Yucatán.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#f6f1ea; --cream:#fbf8f4; --ink:#2b2622; --muted:#6f655c;
+  --sage:#7d8a74; --sage-dk:#5c6955; --rose:#b9776a; --rose-lt:#efe0da;
+  --line:#e4dbd0;
+  --serif:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans:'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;line-height:1.7;font-size:16px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.kicker{font-family:var(--sans);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--sage-dk);font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;color:var(--ink)}
+h1{font-size:clamp(44px,7vw,84px)}
+h2{font-size:clamp(34px,4.6vw,54px)}
+h3{font-size:26px}
+em{font-style:italic;color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;border:1px solid var(--ink);transition:.25s}
+.btn-solid{background:var(--ink);color:var(--cream)}
+.btn-solid:hover{background:var(--sage-dk);border-color:var(--sage-dk)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream)}
+.link{font-size:12px;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:4px;font-weight:500}
+
+/* demo ribbon */
+.ribbon{background:var(--ink);color:#d9cfc4;font-size:12px;text-align:center;padding:8px 16px;letter-spacing:.04em}
+.ribbon b{color:#fff;font-weight:500}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(251,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font-family:var(--serif);font-size:24px;line-height:1}
+.logo small{display:block;font-family:var(--sans);font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.menu{display:flex;gap:30px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.menu a:hover{color:var(--rose)}
+.nav-cta{padding:11px 20px;white-space:nowrap}
+@media(max-width:900px){.menu{display:none}}
+@media(max-width:560px){
+  .ribbon{font-size:10.5px;padding:6px 12px}
+  .logo{font-size:20px}.logo small{font-size:8px;letter-spacing:.2em}
+  .nav-cta{padding:10px 14px;font-size:10px;letter-spacing:.14em}
+  nav .wrap{height:64px}
+}
+
+/* hero */
+.hero{position:relative;background:var(--sand);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;min-height:calc(100vh - 110px);padding-top:70px;padding-bottom:70px}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:520px;margin:26px 0 38px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:220px 220px 4px 4px;background:linear-gradient(160deg,#cfd6c6 0%,#a9b59e 45%,#7d8a74 100%);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.portrait .mono{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:140px;font-style:italic;color:rgba(255,255,255,.55)}
+.portrait .note{position:relative;margin:0 0 22px;background:rgba(251,248,244,.9);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;color:var(--muted)}
+.badge{position:absolute;left:-28px;bottom:60px;background:var(--cream);border:1px solid var(--line);padding:18px 22px;box-shadow:0 18px 40px -20px rgba(43,38,34,.35)}
+.badge .n{font-family:var(--serif);font-size:40px;line-height:1}
+.badge .s{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.stars{color:var(--rose);letter-spacing:3px;font-size:13px}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;min-height:auto;gap:44px;padding-top:48px}
+  .portrait{max-width:420px;width:100%;margin:0 auto}
+  .badge{left:12px;bottom:24px}
+}
+
+/* trust bar */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--cream)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div.t{padding:28px 18px;border-right:1px solid var(--line);text-align:center}
+.trust div.t:last-child{border-right:0}
+.trust .v{font-family:var(--serif);font-size:30px;line-height:1.1}
+.trust .l{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+@media(max-width:760px){.trust .wrap{grid-template-columns:1fr 1fr}.trust div.t:nth-child(2){border-right:0}.trust div.t:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+section{padding:110px 0}
+.head{max-width:680px;margin-bottom:56px}
+.head h2{margin-top:16px}
+.head p{color:var(--muted);margin-top:20px;font-size:17px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.about-art{position:relative;aspect-ratio:1/1;background:var(--rose-lt);display:flex;align-items:center;justify-content:center}
+.about-art .ring{width:62%;aspect-ratio:1/1;border:1px solid var(--rose);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.about-art .ring span{font-family:var(--serif);font-size:24px;font-style:italic;color:var(--rose);line-height:1.3}
+.about p{color:var(--muted);margin-bottom:18px}
+.creds{list-style:none;margin:30px 0 34px;border-top:1px solid var(--line)}
+.creds li{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.creds li span{color:var(--sage);font-family:var(--serif);font-size:20px;line-height:1.2}
+@media(max-width:900px){.about .wrap{grid-template-columns:1fr;gap:44px}}
+
+/* services */
+.services{background:var(--sand)}
+.grid-s{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.card{background:var(--cream);padding:36px 28px 40px;min-height:260px;display:flex;flex-direction:column;transition:.25s}
+.card:hover{background:#fff}
+.card .num{font-family:var(--serif);font-size:15px;color:var(--rose);letter-spacing:.1em}
+.card h3{margin:16px 0 12px;font-size:25px}
+.card p{font-size:14.5px;color:var(--muted)}
+@media(max-width:1000px){.grid-s{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid-s{grid-template-columns:1fr}.card{min-height:0}}
+
+/* conditions */
+.cond{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 28px}
+.cond div{border-top:1px solid var(--line);padding-top:20px}
+.cond .g{font-size:20px;color:var(--sage)}
+.cond h4{font-family:var(--serif);font-weight:400;font-size:22px;margin:10px 0 4px}
+.cond p{font-size:14px;color:var(--muted)}
+@media(max-width:900px){.cond{grid-template-columns:1fr 1fr}}
+
+/* reviews */
+.reviews{background:var(--ink);color:var(--cream)}
+.reviews h2{color:var(--cream)}
+.reviews .kicker{color:#b9c2ae}
+.reviews .head p{color:#bfb4a8}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.rv figure{border:1px solid rgba(255,255,255,.14);padding:34px 30px}
+.rv blockquote{font-family:var(--serif);font-size:24px;font-style:italic;line-height:1.35}
+.rv figcaption{margin-top:22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bfb4a8}
+.rv .stars{display:block;margin-bottom:16px}
+.rv-foot{margin-top:44px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;color:#bfb4a8;font-size:14px}
+@media(max-width:900px){.rv{grid-template-columns:1fr}}
+
+/* locations */
+.loc{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.loc .box{border:1px solid var(--line);padding:34px 30px;background:#fff}
+.loc .box h3{margin:12px 0 10px}
+.loc .box p{font-size:15px;color:var(--muted)}
+.loc .box .link{display:inline-block;margin-top:22px}
+.ins{margin-top:50px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ins span.pill{border:1px solid var(--line);padding:9px 18px;font-size:13px;letter-spacing:.06em;background:var(--cream)}
+@media(max-width:900px){.loc{grid-template-columns:1fr}}
+
+/* cta */
+.cta{background:var(--sage);color:#fff;text-align:center}
+.cta h2{color:#fff;max-width:760px;margin:16px auto 22px}
+.cta em{color:#fff}
+.cta p{max-width:560px;margin:0 auto 38px;color:#eef0ea}
+.cta .kicker{color:#e7ebe2}
+.cta .btn{border-color:#fff;color:#fff}
+.cta .btn-solid{background:#fff;color:var(--ink)}
+.cta .btn-solid:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cta .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+footer{background:var(--sand);padding:56px 0 34px;font-size:14px;color:var(--muted)}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h5{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink);font-weight:500;margin-bottom:14px}
+footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:24px;margin-top:10px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+
+.wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.35)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+.ph{background-color:#cfd6c6;background-size:cover;background-position:center}
+.portrait{background-image:url('https://s3.us-east-1.amazonaws.com/doctoralia.com.mx/doctor/1d981f/1d981f9351502c404cf5c03400b382e2_large.jpg'),linear-gradient(160deg,#cfd6c6 0%,#a9b59e 45%,#7d8a74 100%);background-size:cover,cover;background-position:center top,center}
+.portrait .mono{display:none}
+.hero{background:linear-gradient(180deg,var(--sand) 0%,var(--sand) 78%,var(--cream) 78%)}
+.hero-bg{position:absolute;right:0;top:0;width:42%;height:78%;opacity:.16;background-image:url('https://images.pexels.com/photos/7088498/pexels-photo-7088498.jpeg?auto=compress&cs=tinysrgb&w=1400');background-size:cover;background-position:center;mask-image:linear-gradient(90deg,transparent,#000 40%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%)}
+@media(max-width:900px){.hero-bg{display:none}}
+.mosaic{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:14px;padding:0 24px;max-width:1400px;margin:0 auto}
+.mosaic .ph{height:420px;position:relative}
+.mosaic .ph span{position:absolute;left:18px;bottom:18px;background:rgba(251,248,244,.92);padding:8px 14px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+@media(max-width:800px){.mosaic{grid-template-columns:1fr 1fr}.mosaic .ph{height:240px}.mosaic .ph:first-child{grid-column:1/-1}}
+.about-art{background-image:url('https://images.pexels.com/photos/7088498/pexels-photo-7088498.jpeg?auto=compress&cs=tinysrgb&w=1400');background-size:cover;background-position:center;background-color:var(--rose-lt);aspect-ratio:4/5;align-items:flex-end;justify-content:flex-start}
+.about-art .quote{margin:0 0 -30px -24px;background:var(--cream);padding:26px 28px;max-width:78%;font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.3;color:var(--rose);box-shadow:0 18px 40px -22px rgba(43,38,34,.4)}
+@media(max-width:900px){.about-art .quote{margin:0 0 16px 16px}}
+.feature{display:grid;grid-template-columns:1fr 1fr;min-height:560px;background:var(--rose-lt)}
+.feature .ph{min-height:420px}
+.feature .txt{padding:90px 70px;display:flex;flex-direction:column;justify-content:center}
+.feature .txt p{color:var(--muted);margin:20px 0 30px;max-width:460px}
+.feature ul{list-style:none;margin:0 0 34px}
+.feature li{padding:10px 0;border-bottom:1px solid rgba(185,119,106,.25);font-size:15px}
+.feature li:before{content:"✦";color:var(--rose);margin-right:12px}
+@media(max-width:900px){.feature{grid-template-columns:1fr}.feature .txt{padding:60px 24px}}
+.card .img{height:170px;margin:-36px -28px 24px;background-color:#e7e1d8;background-size:cover;background-position:center}
+.loc-hero{height:340px;margin-bottom:44px;position:relative}
+.cta{position:relative;background-image:linear-gradient(rgba(92,105,85,.88),rgba(92,105,85,.88)),url('https://images.pexels.com/photos/7089329/pexels-photo-7089329.jpeg?auto=compress&cs=tinysrgb&w=1400');background-size:cover;background-position:center}
+.editable{background:var(--rose-lt);border:1px dashed var(--rose);padding:22px 26px;margin-top:40px;font-size:14.5px;color:var(--ink);display:flex;gap:16px;align-items:flex-start}
+.editable b{font-weight:500}
+</style>
+</head>
+<body>
+
+<div class="ribbon"><b>Propuesta de diseño</b> de WD Studio para la Dra. Abigail Díaz Briceño · fotos de muestra y textos de Doctoralia: todo se puede cambiar</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#inicio" class="logo">Dra. Abigail Díaz<small>Ginecología y Obstetricia</small></a>
+    <div class="menu">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#opiniones">Opiniones</a>
+      <a href="#consultorios">Consultorios</a>
+    </div>
+    <a class="btn btn-solid nav-cta" href="https://wa.me/529991345787" target="_blank" rel="noopener">Agendar cita</a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Ginecología y Obstetricia · Mérida, Yucatán</div>
+      <h1 style="margin-top:22px">Cuidar tu salud, con <em>explicaciones claras</em></h1>
+      <p class="lead">Atención ginecológica y obstétrica con trato cercano: consulta, control de embarazo, colposcopia y ginecología estética y funcional, en el centro de Mérida y en línea.</p>
+      <div class="ctas">
+        <a class="btn btn-solid" href="https://wa.me/529991345787" target="_blank" rel="noopener">Agendar por WhatsApp</a>
+        <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div class="portrait"><div class="mono">AD</div></div>
+      <div class="badge"><div class="stars">★★★★★</div><div class="n">811</div><div class="s">opiniones en Doctoralia</div></div>
+    </div>
+  </div>
+</header>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="t"><div class="v">5 / 5</div><div class="l">Calificación de pacientes</div></div>
+    <div class="t"><div class="v">811</div><div class="l">Opiniones verificadas</div></div>
+    <div class="t"><div class="v">CMGO</div><div class="l">Certificada por el Consejo</div></div>
+    <div class="t"><div class="v">3</div><div class="l">Formas de consulta</div></div>
+  </div>
+</div>
+
+<div style="padding-top:70px" class="mosaic">
+  <div class="ph" style="background-image:url('https://images.pexels.com/photos/5619462/pexels-photo-5619462.jpeg?auto=compress&cs=tinysrgb&w=1400')"><span>Consultorio</span></div>
+  <div class="ph" style="background-image:url('https://images.pexels.com/photos/5853669/pexels-photo-5853669.jpeg?auto=compress&cs=tinysrgb&w=1400')"><span>Embarazo</span></div>
+  <div class="ph" style="background-image:url('https://images.pexels.com/photos/3791554/pexels-photo-3791554.jpeg?auto=compress&cs=tinysrgb&w=1400')"><span>Bienestar</span></div>
+</div>
+
+<section class="about" id="sobre-mi">
+  <div class="wrap">
+    <div class="about-art"><div class="quote">“Mi objetivo es brindarte una atención de calidad”</div></div>
+    <div>
+      <div class="kicker">Sobre mí</div>
+      <h2 style="margin:16px 0 26px">Formada en Mérida, <em>dedicada a cada paciente</em></h2>
+      <p>Soy médica ginecóloga y obstetra. Estudié Medicina General y la especialidad en Ginecología y Obstetricia en Mérida, avalada por la Universidad Autónoma de Yucatán.</p>
+      <p>Sigo formándome en colposcopia, ginecología estética y funcional y láser CO2 fraccionado, para ofrecerte opciones actuales con la misma atención de siempre.</p>
+      <ul class="creds">
+        <li><span>✦</span>Certificada por el Consejo Mexicano de Ginecología y Obstetricia</li>
+        <li><span>✦</span>Diplomado en Colposcopia y Patología del tracto genital inferior (UADY)</li>
+        <li><span>✦</span>Experiencia en Hospital Agustín O'Horán y Hospital Materno Infantil</li>
+        <li><span>✦</span>Cédula profesional 11684359</li>
+      </ul>
+      <a class="link" href="https://wa.me/529991345787" target="_blank" rel="noopener">Agenda tu consulta</a>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">Servicios</div>
+      <h2>Atención integral <em>en cada etapa</em></h2>
+      <p>Más de 30 servicios, desde la revisión anual hasta la cirugía ginecológica. Estos son los más solicitados.</p>
+    </div>
+    <div class="grid-s">
+      <div class="card"><div class="img" style="background-image:url('https://images.pexels.com/photos/7088498/pexels-photo-7088498.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><span class="num">01</span><h3>Consulta y check up</h3><p>Revisión ginecológica completa, Papanicolaou y exploración mamaria.</p></div>
+      <div class="card"><div class="img" style="background-image:url('https://images.pexels.com/photos/7088531/pexels-photo-7088531.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><span class="num">02</span><h3>Embarazo</h3><p>Control prenatal, embarazo de alto riesgo y atención del parto.</p></div>
+      <div class="card"><div class="img" style="background-image:url('https://images.pexels.com/photos/7089387/pexels-photo-7089387.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><span class="num">03</span><h3>Colposcopia</h3><p>Detección y tratamiento de VPH y lesiones del cuello uterino.</p></div>
+      <div class="card"><div class="img" style="background-image:url('https://images.pexels.com/photos/7089037/pexels-photo-7089037.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div><span class="num">04</span><h3>Anticoncepción</h3><p>Colocación y retiro de DIU e implante subdérmico.</p></div>
+      <div class="card"><span class="num">05</span><h3>Ginecología estética</h3><p>Rejuvenecimiento genital, láser CO2 fraccionado y labioplastia.</p></div>
+      <div class="card"><span class="num">06</span><h3>Cirugía ginecológica</h3><p>Histeroscopia, ligadura de trompas por laparoscopia e histerectomía.</p></div>
+      <div class="card"><span class="num">07</span><h3>Salud sexual</h3><p>Diagnóstico y tratamiento de infecciones de transmisión sexual.</p></div>
+      <div class="card"><span class="num">08</span><h3>Consulta en línea</h3><p>Videoconsulta desde casa, con receta en línea.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="feature">
+  <div class="ph" style="background-image:url('https://images.pexels.com/photos/7089329/pexels-photo-7089329.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+  <div class="txt">
+    <div class="kicker">Embarazo</div>
+    <h2 style="margin-top:16px">Te acompaño <em>de principio a fin</em></h2>
+    <p>Control prenatal cercano, atención del embarazo de alto riesgo y del parto, con explicaciones claras en cada consulta.</p>
+    <ul><li>Control prenatal y ultrasonido</li><li>Embarazo de alto riesgo y diabetes gestacional</li><li>Asistencia y control del parto</li></ul>
+    <div><a class="btn btn-solid" href="https://wa.me/529991345787" target="_blank" rel="noopener">Agendar control prenatal</a></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">Padecimientos que atiendo</div>
+      <h2>Te acompaño con <em>diagnóstico y tratamiento</em></h2>
+    </div>
+    <div class="cond">
+      <div><span class="g">◎</span><h4>Embarazo de alto riesgo</h4><p>Seguimiento cercano en cada trimestre.</p></div>
+      <div><span class="g">△</span><h4>Miomas uterinos</h4><p>Evaluación y opciones de tratamiento.</p></div>
+      <div><span class="g">◇</span><h4>Virus del papiloma</h4><p>Detección temprana y control.</p></div>
+      <div><span class="g">☽</span><h4>Endometriosis</h4><p>Manejo del dolor y la fertilidad.</p></div>
+      <div><span class="g">◌</span><h4>Diabetes gestacional</h4><p>Control durante el embarazo.</p></div>
+      <div><span class="g">▽</span><h4>Sangrado anormal</h4><p>Estudio de la causa y tratamiento.</p></div>
+      <div><span class="g">✦</span><h4>Ovario poliquístico</h4><p>Tratamiento a tu medida.</p></div>
+      <div><span class="g">⌂</span><h4>Atrofia genital</h4><p>Láser CO2 fraccionado y otras opciones.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="opiniones">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">Opiniones de pacientes</div>
+      <h2>811 pacientes <em>la recomiendan</em></h2>
+      <p>Lo que más destacan: explicaciones detalladas, dedicación durante la visita e instalaciones excelentes.</p>
+    </div>
+    <div class="rv">
+      <figure><span class="stars">★★★★★</span><blockquote>“Super atenta, me explicó todas mis dudas.”</blockquote><figcaption>Jaquelin M. · Noviembre 2026</figcaption></figure>
+      <figure><span class="stars">★★★★★</span><blockquote>“Muy buena atención, explicación clara y detallada. La doctora muy amable y atenta.”</blockquote><figcaption>E. C. · Noviembre 2026</figcaption></figure>
+      <figure><span class="stars">★★★★★</span><blockquote>“Excelente atención por parte de la doctora, ante cualquier duda nos explicaba.”</blockquote><figcaption>M. H. · Octubre 2026</figcaption></figure>
+    </div>
+    <div class="rv-foot">Opiniones verificadas en Doctoralia · 5 de 5 estrellas</div>
+  </div>
+</section>
+
+<section id="consultorios">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker">Consultorios</div>
+      <h2>En el centro de Mérida <em>o desde casa</em></h2>
+    </div>
+    <div class="ph loc-hero" style="background-image:url('https://images.pexels.com/photos/5619462/pexels-photo-5619462.jpeg?auto=compress&cs=tinysrgb&w=1400')"></div>
+    <div class="loc">
+      <div class="box"><div class="kicker">01 · Centro</div><h3>Humaniti</h3><p>Calle 33 #496 x 56 y 56 A, consultorio 220, Centro, Mérida.</p><p style="margin-top:8px">999 134 5787 · 999 724 5068</p><a class="link" href="https://www.google.com/maps?q=20.9850731,-89.6161346" target="_blank" rel="noopener">Cómo llegar</a></div>
+      <div class="box"><div class="kicker">02 · Norte</div><h3>Terranova</h3><p>Consultorio en Terranova, Mérida.</p><p style="margin-top:8px">Agenda tu cita por WhatsApp.</p><a class="link" href="https://www.google.com/maps?q=20.967371,-89.5925827" target="_blank" rel="noopener">Cómo llegar</a></div>
+      <div class="box"><div class="kicker">03 · En línea</div><h3>Videoconsulta</h3><p>Consulta desde cualquier lugar, con receta en línea.</p><p style="margin-top:8px">Pago con tarjeta, transferencia o PayPal.</p><a class="link" href="https://wa.me/529991345787" target="_blank" rel="noopener">Agendar</a></div>
+    </div>
+    <div class="ins"><span class="kicker" style="margin-right:8px">Aseguradoras</span><span class="pill">AXA Seguros</span><span class="pill">Seguros Atlas</span><span class="pill">MetLife México</span><span class="pill">BX+</span></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="kicker">Agenda tu cita</div>
+    <h2>Tu próxima consulta, <em>a un mensaje</em></h2>
+    <p>Escríbenos por WhatsApp y te confirmamos día y hora en el consultorio que te quede mejor.</p>
+    <div class="ctas">
+      <a class="btn btn-solid" href="https://wa.me/529991345787" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      <a class="btn" href="tel:+529991345787">Llamar</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding:70px 0">
+  <div class="wrap">
+    <div class="editable" style="margin-top:0"><span style="font-size:22px;color:var(--rose)">✎</span><div><b>Esta es una propuesta y todo se puede modificar.</b> Las fotos son de muestra y se cambian por fotos de su consultorio. Los textos salen de su perfil de Doctoralia y los ajustamos a su gusto. Colores, secciones y servicios también se pueden cambiar. Puede ir en español o también en inglés.</div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><div class="logo" style="color:var(--ink)">Dra. Abigail Díaz Briceño<small>Ginecología y Obstetricia · Mérida</small></div><p style="margin-top:16px;max-width:340px">Certificada por el Consejo Mexicano de Ginecología y Obstetricia. Cédula profesional 11684359.</p></div>
+    <div><h5>Contacto</h5><p>999 134 5787<br>999 724 5068</p></div>
+    <div><h5>Redes</h5><p><a href="https://www.instagram.com/ginecologadraabigail/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/Dra.AbigailGinecologa" target="_blank" rel="noopener">Facebook</a></p></div>
+    <div class="legal"><span>© 2026 Dra. Abigail Díaz Briceño</span><span>Propuesta de diseño por WD Studio · wdstudio.agency</span></div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/529991345787" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.2-1.4c1.4.8 3.1 1.2 4.8 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+
+</body>
+</html>
