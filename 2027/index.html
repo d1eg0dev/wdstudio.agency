@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WD Studio — 2027 Season</title>
+<meta name="description" content="Two ways to start 2027 with WD Studio: a Direct Booking Strategy session for your property, or reserve your 2027 project with 2026 pricing and a bonus. Limited spots.">
+<meta property="og:title" content="WD Studio — 2027 Season">
+<meta property="og:description" content="Direct Booking Strategy for luxury properties, and limited 2027 project slots at 2026 pricing.">
+<meta property="og:image" content="https://wdstudio.agency/images/work/hero-desktop.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Helios Ext';src:url('../fonts/HeliosExt.woff2') format('woff2'),url('../fonts/HeliosExt.woff') format('woff');font-weight:400;font-display:swap}
+:root{
+  --ink:#0B0B0B;--paper:#FFFFFF;--bone:#F4F2ED;
+  --g800:#262626;--g700:#404040;--g500:#737373;--g400:#A3A3A3;--g300:#D4D4D4;--g200:#E7E5E1;
+  --display:'Cormorant Garamond',Georgia,serif;
+  --brand:'Helios Ext','Helvetica Neue',Arial,sans-serif;
+  --body:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:300;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+html[data-lang="en"] .es{display:none}
+html[data-lang="es"] .en{display:none}
+.container{max-width:1280px;margin:0 auto;padding:0 40px}
+.label{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--g500);font-weight:500}
+.heading{font-family:var(--display);font-weight:300;font-size:clamp(2rem,4.2vw,3.4rem);line-height:1.14;letter-spacing:-.01em;margin-top:18px}
+.btn{display:inline-block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;padding:16px 30px;transition:all .3s;cursor:pointer;font-family:inherit;border:1px solid transparent;text-align:center}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--g800)}
+.btn-outline{border-color:var(--ink);color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{background:var(--g300)}
+
+nav{position:fixed;inset:0 0 auto 0;z-index:80;padding:20px 0;transition:.4s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);padding:13px 0;border-bottom-color:var(--g200)}
+.nav-in{max-width:1280px;margin:0 auto;padding:0 40px;display:flex;justify-content:space-between;align-items:center}
+.nav-logo img{height:22px;width:auto}
+.logo-dark{display:none}
+nav.solid .logo-light{display:none}
+nav.solid .logo-dark{display:block}
+.nav-right{display:flex;gap:26px;align-items:center;color:#fff}
+nav.solid .nav-right{color:var(--g700)}
+.lang{display:flex;gap:5px;font-size:11px;letter-spacing:.1em}
+.lang button{background:none;border:none;cursor:pointer;font:inherit;color:inherit;opacity:.55}
+.lang button.active{opacity:1;font-weight:500}
+.nav-link{font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+
+header{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+header .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,.15) 40%,rgba(0,0,0,.65) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;padding-bottom:80px}
+.hero-eyebrow{font-size:10px;letter-spacing:.32em;text-transform:uppercase;margin-bottom:22px;opacity:.85}
+.hero-title{font-family:var(--brand);font-size:clamp(2.4rem,8vw,6.4rem);line-height:1;letter-spacing:.005em}
+.hero-sub{font-family:var(--display);font-style:italic;font-size:clamp(1.25rem,2.6vw,1.9rem);line-height:1.32;max-width:30ch;margin-top:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
+.btn-line{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+
+.intro{padding:110px 0;background:var(--bone)}
+.intro-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:80px}
+.intro p{font-size:1.05rem;color:var(--g700);max-width:58ch}
+.intro p+p{margin-top:1rem}
+
+.offers{padding:110px 0}
+.offers-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--g200);border:1px solid var(--g200);margin-top:56px}
+.offer{background:#fff;padding:clamp(28px,4vw,52px);display:flex;flex-direction:column}
+.offer.dark{background:var(--ink);color:#fff}
+.offer .num{font-family:var(--display);font-size:1.1rem;color:var(--g500)}
+.offer h3{font-family:var(--display);font-weight:300;font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.1;margin:18px 0 14px}
+.offer .desc{color:var(--g700);max-width:44ch}
+.offer.dark .desc{color:var(--g300)}
+.offer .price{display:flex;align-items:baseline;gap:10px;margin:30px 0 4px}
+.offer .price .n{font-family:var(--display);font-size:clamp(2.6rem,5vw,3.6rem);line-height:1;font-weight:300}
+.offer .price .c{font-size:11px;letter-spacing:.2em;color:var(--g500)}
+.offer .price-note{font-size:.85rem;color:var(--g500)}
+.offer ul{list-style:none;margin:26px 0 32px;flex:1}
+.offer li{padding:11px 0;border-top:1px solid var(--g200);font-size:.95rem;display:flex;gap:12px}
+.offer.dark li{border-color:rgba(255,255,255,.14)}
+.offer li::before{content:"—";color:var(--g400)}
+.offer .actions{display:flex;flex-direction:column;gap:10px}
+.offer .fine{font-size:.78rem;color:var(--g500);margin-top:14px}
+.slots{display:inline-flex;gap:6px;align-items:center;margin-top:8px;font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--g400)}
+.slots i{width:9px;height:9px;border:1px solid currentColor;border-radius:50%;display:inline-block}
+.slots i.taken{background:currentColor}
+
+.who{padding:110px 0;background:var(--bone)}
+.who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
+.who-grid h4{font-family:var(--display);font-weight:400;font-size:1.5rem;margin:14px 0 10px}
+.who-grid p{color:var(--g700);font-size:.95rem}
+.who-grid .n{font-size:10px;letter-spacing:.3em;color:var(--g500)}
+
+.work{padding:110px 0}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+.thumbs a{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--g200)}
+.thumbs img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.thumbs a:hover img{transform:scale(1.04)}
+.thumbs span{position:absolute;left:16px;bottom:14px;color:#fff;font-size:10px;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+
+.faq{padding:110px 0;background:var(--bone)}
+.faq .container{max-width:900px}
+details{border-top:1px solid var(--g300);padding:20px 0}
+details:last-of-type{border-bottom:1px solid var(--g300)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:var(--display);font-size:1.35rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--g500)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--g700);max-width:64ch}
+
+.cta{padding:120px 0;background:var(--ink);color:#fff;text-align:center}
+.cta h2{font-family:var(--display);font-weight:300;font-size:clamp(2rem,4.5vw,3.6rem);line-height:1.1;max-width:20ch;margin:0 auto 18px}
+.cta p{color:var(--g400);margin-bottom:34px}
+.cta .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{padding:28px 0;font-size:.78rem;color:var(--g500);border-top:1px solid var(--g200)}
+footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+@media(max-width:900px){
+  .container,.nav-in{padding:0 22px}
+  .intro-grid,.offers-grid{grid-template-columns:1fr;gap:40px}
+  .offers-grid{gap:1px}
+  .who-grid{grid-template-columns:1fr;gap:28px}
+  .thumbs{grid-template-columns:1fr 1fr}
+  .nav-link{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-in">
+    <a href="/" class="nav-logo">
+      <img class="logo-light" src="../images/work/logo-light.png" alt="WD Studio Agency">
+      <img class="logo-dark" src="../images/work/logo-dark.png" alt="WD Studio Agency">
+    </a>
+    <div class="nav-right">
+      <a href="/#work" class="nav-link"><span class="en">Work</span><span class="es">Trabajo</span></a>
+      <a href="#offers" class="nav-link"><span class="en">2027 Season</span><span class="es">Temporada 2027</span></a>
+      <div class="lang"><button data-lang="en" class="active">EN</button><span>/</span><button data-lang="es">ES</button></div>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <img class="bg" src="../images/work/hero-desktop.jpg" alt="Costa Careyes">
+  <div class="hero-in">
+    <div class="container">
+      <p class="hero-eyebrow"><span class="en">2027 Season · Limited</span><span class="es">Temporada 2027 · Limitado</span></p>
+      <h1 class="hero-title">2027</h1>
+      <p class="hero-sub"><span class="en">High season is here. Make sure your property's next bookings come to you, not to a portal.</span><span class="es">La temporada alta ya llegó. Haz que las próximas reservas de tu propiedad lleguen a ti, no a un portal.</span></p>
+      <div class="hero-actions">
+        <a href="#strategy" class="btn btn-light"><span class="en">Booking Strategy · $300</span><span class="es">Estrategia de reservas · $300</span></a>
+        <a href="#reserve" class="btn btn-line"><span class="en">Reserve a 2027 slot</span><span class="es">Aparta tu lugar 2027</span></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="container intro-grid">
+    <div>
+      <p class="label"><span class="en">Why now</span><span class="es">Por qué ahora</span></p>
+      <h2 class="heading"><span class="en">Every booking through a portal is a booking you share.</span><span class="es">Cada reserva por portal es una reserva que compartes.</span></h2>
+    </div>
+    <div>
+      <p><span class="en">December to April is when your property earns the most, and when commissions cost you the most. The guests are already looking for you. The question is whether they find a page that converts, or end up booking through someone else.</span><span class="es">De diciembre a abril es cuando tu propiedad más gana, y cuando más te cuestan las comisiones. Los huéspedes ya te están buscando. La pregunta es si encuentran una página que convierte, o si terminan reservando por alguien más.</span></p>
+      <p><span class="en">For the 2027 season we're opening two ways to work with us: a focused strategy session you can act on this month, and a small number of 2027 project slots at this year's pricing.</span><span class="es">Para la temporada 2027 abrimos dos formas de trabajar con nosotros: una sesión de estrategia puntual que puedes aplicar este mismo mes, y pocos lugares para proyectos 2027 con precios de este año.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="offers" id="offers">
+  <div class="container">
+    <p class="label"><span class="en">The offers</span><span class="es">Las ofertas</span></p>
+    <h2 class="heading"><span class="en">Two ways to start the season.</span><span class="es">Dos formas de empezar la temporada.</span></h2>
+
+    <div class="offers-grid">
+      <!-- OFERTA 1 -->
+      <div class="offer" id="strategy">
+        <span class="num">I</span>
+        <h3><span class="en">Direct Booking Strategy</span><span class="es">Estrategia de Reservas Directas</span></h3>
+        <p class="desc"><span class="en">A working session on your property's digital presence, from search to booking. You leave with a written plan to win more direct reservations and depend less on portals.</span><span class="es">Una sesión de trabajo sobre la presencia digital de tu propiedad, de la búsqueda a la reserva. Sales con un plan escrito para ganar más reservas directas y depender menos de los portales.</span></p>
+        <div class="price"><span class="n">$300</span><span class="c">USD</span></div>
+        <p class="price-note"><span class="en">100% credited toward any WD Studio project contracted before March 31, 2027.</span><span class="es">100% abonable a cualquier proyecto de WD Studio contratado antes del 31 de marzo de 2027.</span></p>
+        <ul>
+          <li><span class="en">Audit of your website, listings and booking flow before we meet</span><span class="es">Auditoría de tu sitio, tus anuncios y tu flujo de reserva antes de la sesión</span></li>
+          <li><span class="en">90-minute 1:1 video session with Diego</span><span class="es">Sesión 1:1 de 90 minutos por videollamada con Diego</span></li>
+          <li><span class="en">Written direct-booking roadmap within 5 business days</span><span class="es">Plan escrito de reservas directas en 5 días hábiles</span></li>
+          <li><span class="en">Prioritized quick wins you can apply this season</span><span class="es">Mejoras rápidas priorizadas para aplicar esta temporada</span></li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-dark" data-pay="strategy" href="#"><span class="en">Book the strategy · $300 USD</span><span class="es">Reservar la estrategia · $300 USD</span></a>
+        </div>
+        <p class="fine"><span class="en">Also available as a gift for a property owner you know.</span><span class="es">También disponible para regalar a un dueño de propiedad que conozcas.</span></p>
+      </div>
+
+      <!-- OFERTA 2 -->
+      <div class="offer dark" id="reserve">
+        <span class="num">II</span>
+        <h3><span class="en">Reserve your 2027 project</span><span class="es">Aparta tu proyecto 2027</span></h3>
+        <p class="desc"><span class="en">Planning a new website, booking system, brand or shoot for next year? Reserve your slot now, keep 2026 pricing, and get a bonus on top.</span><span class="es">¿Planeas un sitio nuevo, sistema de reservas, marca o sesión de fotos para el próximo año? Aparta tu lugar ahora, conserva precios 2026 y llévate un bono.</span></p>
+        <div class="price"><span class="n">$500</span><span class="c"><span class="en">USD DEPOSIT</span><span class="es">USD ANTICIPO</span></span></div>
+        <p class="price-note"><span class="en">Fully credited to your project. Offer ends December 31, 2026.</span><span class="es">Se abona completo a tu proyecto. Oferta válida hasta el 31 de diciembre de 2026.</span></p>
+        <ul>
+          <li><span class="en">2026 pricing locked for your 2027 project</span><span class="es">Precio 2026 congelado para tu proyecto 2027</span></li>
+          <li><span class="en">Priority start date in Q1 2027</span><span class="es">Fecha de inicio prioritaria en el primer trimestre de 2027</span></li>
+          <li><span class="en">Bonus: 3 months of maintenance and updates included</span><span class="es">Bono: 3 meses de mantenimiento y actualizaciones incluidos</span></li>
+          <li><span class="en">Scope defined together in a kickoff call</span><span class="es">Alcance definido juntos en una llamada de arranque</span></li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-light" data-pay="reserve" href="#"><span class="en">Reserve my slot · $500 USD</span><span class="es">Apartar mi lugar · $500 USD</span></a>
+        </div>
+        <div class="slots" id="slots"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="who">
+  <div class="container">
+    <p class="label"><span class="en">Who it's for</span><span class="es">Para quién es</span></p>
+    <h2 class="heading"><span class="en">Built for the people behind the property.</span><span class="es">Hecho para quienes están detrás de la propiedad.</span></h2>
+    <div class="who-grid">
+      <div><span class="n">01</span><h4><span class="en">Villa owners</span><span class="es">Dueños de villas</span></h4><p><span class="en">Who rent through portals and want more guests booking directly with them.</span><span class="es">Que rentan por portales y quieren que más huéspedes reserven directo con ellos.</span></p></div>
+      <div><span class="n">02</span><h4><span class="en">Property managers</span><span class="es">Administradores</span></h4><p><span class="en">Running several homes or a collection, who need one clear system to sell them.</span><span class="es">Que llevan varias casas o una colección, y necesitan un sistema claro para venderlas.</span></p></div>
+      <div><span class="n">03</span><h4><span class="en">Boutique hotels & developments</span><span class="es">Hoteles boutique y desarrollos</span></h4><p><span class="en">Whose digital presence doesn't yet match the quality of the place.</span><span class="es">Cuya presencia digital todavía no está a la altura del lugar.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="work">
+  <div class="container">
+    <p class="label"><span class="en">Recent work</span><span class="es">Trabajo reciente</span></p>
+    <h2 class="heading"><span class="en">The properties we've worked with.</span><span class="es">Propiedades con las que hemos trabajado.</span></h2>
+    <div class="thumbs">
+      <a href="/#work"><img src="../images/work/copal.webp" alt="Casa Copal" loading="lazy"><span>Casa Copal</span></a>
+      <a href="/#work"><img src="../images/work/tauro.webp" alt="Casa Tauro" loading="lazy"><span>Casa Tauro</span></a>
+      <a href="/#work"><img src="../images/work/triton.webp" alt="Villas Tritón" loading="lazy"><span>Villas Tritón</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="container">
+    <p class="label">FAQ</p>
+    <h2 class="heading" style="margin-bottom:36px"><span class="en">Questions.</span><span class="es">Preguntas.</span></h2>
+    <details><summary><span class="en">What happens after I pay for the strategy?</span><span class="es">¿Qué pasa después de pagar la estrategia?</span></summary><p><span class="en">You'll receive a short questionnaire and a link to pick your session time. We audit your site and listings before we meet, so the 90 minutes go straight to decisions.</span><span class="es">Recibes un cuestionario corto y un link para elegir el horario. Auditamos tu sitio y tus anuncios antes de la sesión, para que los 90 minutos vayan directo a decisiones.</span></p></details>
+    <details><summary><span class="en">How does the $300 credit work?</span><span class="es">¿Cómo funciona el abono de $300?</span></summary><p><span class="en">If you hire WD Studio for any project before March 31, 2027, the full $300 is deducted from the project total.</span><span class="es">Si contratas a WD Studio para cualquier proyecto antes del 31 de marzo de 2027, los $300 se descuentan completos del total.</span></p></details>
+    <details><summary><span class="en">What does the $500 deposit lock in?</span><span class="es">¿Qué asegura el anticipo de $500?</span></summary><p><span class="en">Your place in our Q1 2027 calendar, 2026 pricing for the project, and 3 months of maintenance after launch. The deposit is deducted from your project total. We define the scope together in a kickoff call.</span><span class="es">Tu lugar en el calendario del primer trimestre de 2027, el precio 2026 para el proyecto y 3 meses de mantenimiento después del lanzamiento. El anticipo se descuenta del total. El alcance lo definimos juntos en una llamada de arranque.</span></p></details>
+    <details><summary><span class="en">Can I pay in Mexican pesos?</span><span class="es">¿Puedo pagar en pesos?</span></summary><p><span class="en">Yes. Write to us and we'll send you a payment link in MXN.</span><span class="es">Sí. Escríbenos y te mandamos un link de pago en MXN.</span></p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2><span class="en">The season won't wait. Neither should your bookings.</span><span class="es">La temporada no espera. Tus reservas tampoco deberían.</span></h2>
+    <p><span class="en">Strategy $300 USD · 2027 slots until December 31</span><span class="es">Estrategia $300 USD · Lugares 2027 hasta el 31 de diciembre</span></p>
+    <div class="actions">
+      <a href="#strategy" class="btn btn-light"><span class="en">Booking Strategy</span><span class="es">Estrategia de reservas</span></a>
+      <a href="https://wa.link/al6913" target="_blank" rel="noopener" class="btn btn-line"><span class="en">Talk on WhatsApp</span><span class="es">Hablar por WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <span>© 2026 WD Studio Agency</span>
+    <span><a href="/">wdstudio.agency</a> · <a href="mailto:diego@wdstudio.agency">diego@wdstudio.agency</a></span>
+  </div>
+</footer>
+
+<script>
+/* ==========================================================
+   CONFIGURACIÓN — edita solo esta parte
+   ========================================================== */
+// Links de pago de Stripe. Vacíos = el botón abre WhatsApp.
+const STRIPE = {
+  strategy: 'https://buy.stripe.com/4gM5kDeRjbHA5sH2KN2Nq06',  // $300 USD — Direct Booking Strategy
+  reserve:  'https://buy.stripe.com/dRmbJ1eRj5jcaN11GJ2Nq07'   // $500 USD — Anticipo proyecto 2027
+};
+const WHATSAPP = 'https://wa.link/al6913';
+// Lugares para proyectos 2027
+const SLOTS_TOTAL = 4;
+const SLOTS_TAKEN = 0;
+/* ========================================================== */
+
+const html=document.documentElement;
+function setLang(l){
+  html.dataset.lang=l; html.lang=l;
+  document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('active',b.dataset.lang===l));
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+if((navigator.language||'').toLowerCase().startsWith('es')) setLang('es');
+
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('solid',scrollY>60);
+onScroll(); addEventListener('scroll',onScroll,{passive:true});
+
+document.querySelectorAll('[data-pay]').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();
+  window.open(STRIPE[a.dataset.pay]||WHATSAPP,'_blank','noopener');
+}));
+
+const left=Math.max(SLOTS_TOTAL-SLOTS_TAKEN,0);
+document.getElementById('slots').innerHTML=
+  Array.from({length:SLOTS_TOTAL},(_,i)=>`<i class="${i<SLOTS_TAKEN?'taken':''}"></i>`).join('')+
+  `&nbsp; <span class="en">${left} of ${SLOTS_TOTAL} slots left</span><span class="es">${left} de ${SLOTS_TOTAL} lugares disponibles</span>`;
+</script>
+</body>
+</html>
