@@ -3,12 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WD Studio — 2027 Season</title>
-<meta name="description" content="Two ways to start 2027 with WD Studio: a Direct Booking Strategy session for your property, or reserve your 2027 project with 2026 pricing and a bonus. Limited spots.">
-<meta property="og:title" content="WD Studio — 2027 Season">
-<meta property="og:description" content="Direct Booking Strategy for luxury properties, and limited 2027 project slots at 2026 pricing.">
-<meta property="og:image" content="https://wdstudio.agency/images/work/hero-desktop.jpg">
+<title>Direct Booking Strategy for Luxury Villas · WD Studio 2027</title>
+<meta name="description" content="Stop losing 15–20% of every booking to Airbnb and Booking.com. Calculate what portal commissions cost your villa, then get a Direct Booking Strategy ($300) or reserve a 2027 website project at 2026 pricing. WD Studio, luxury property design since 2019.">
+<meta name="keywords" content="direct bookings, luxury villa website, vacation rental marketing, reduce Airbnb commission, booking engine, hotel website design, Costa Careyes, reservas directas, página web villa de lujo">
+<link rel="canonical" href="https://wdstudio.agency/2027/">
+<meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://wdstudio.agency/2027/">
+<meta property="og:title" content="How much are portals costing your villa? · WD Studio 2027">
+<meta property="og:description" content="Calculate your commission leak, then win more direct bookings this season. Strategy $300 USD · 4 project slots for Q1 2027.">
+<meta property="og:image" content="https://wdstudio.agency/2027/og-2027.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wdstudio.agency/2027/og-2027.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"ProfessionalService","name":"WD Studio","url":"https://wdstudio.agency","email":"diego@wdstudio.agency","foundingDate":"2019","description":"Design and development studio for luxury properties: websites, booking systems, photography and AI for villas, hotels and developments.","areaServed":"Worldwide","sameAs":["https://www.behance.net/wdstudioagency"]},
+{"@type":"Service","name":"Direct Booking Strategy","serviceType":"Direct booking strategy for vacation rentals","provider":{"@type":"Organization","name":"WD Studio","url":"https://wdstudio.agency"},"description":"Audit of your website, listings and booking flow, a 90-minute 1:1 session and a written direct-booking roadmap within 5 business days.","offers":{"@type":"Offer","price":"300","priceCurrency":"USD","url":"https://buy.stripe.com/4gM5kDeRjbHA5sH2KN2Nq06"}},
+{"@type":"Service","name":"2027 Project Reservation","provider":{"@type":"Organization","name":"WD Studio"},"description":"Deposit to reserve a Q1 2027 website, booking system, branding or photography project at 2026 pricing, with 3 months of maintenance included.","offers":{"@type":"Offer","price":"500","priceCurrency":"USD","availability":"https://schema.org/LimitedAvailability","validThrough":"2026-12-31","url":"https://buy.stripe.com/dRmbJ1eRj5jcaN11GJ2Nq07"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What happens after I pay for the Direct Booking Strategy?","acceptedAnswer":{"@type":"Answer","text":"You receive a short questionnaire and a link to book your session. We audit your site and listings before we meet, and you get a written roadmap within 5 business days."}},
+{"@type":"Question","name":"How does the $300 credit work?","acceptedAnswer":{"@type":"Answer","text":"If you hire WD Studio for any project before March 31, 2027, the full $300 is deducted from the project total."}},
+{"@type":"Question","name":"What does the $500 deposit lock in?","acceptedAnswer":{"@type":"Answer","text":"A Q1 2027 start date, 2026 pricing and 3 months of maintenance after launch. The deposit is deducted from the project total."}}
+]}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -91,6 +110,27 @@ header::after{content:"";position:absolute;inset:0;background:linear-gradient(18
 .slots i{width:9px;height:9px;border:1px solid currentColor;border-radius:50%;display:inline-block}
 .slots i.taken{background:currentColor}
 
+/* CALC */
+.calc{padding:110px 0;background:#fff}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--g200);border:1px solid var(--g200);margin-top:56px}
+.calc-in,.calc-out{background:#fff;padding:clamp(28px,4vw,52px)}
+.calc-out{background:var(--ink);color:#fff;display:flex;flex-direction:column}
+.field{margin-bottom:34px}
+.field-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.field-top b{font-family:var(--display);font-size:1.7rem;font-weight:400;font-variant-numeric:tabular-nums}
+.field label{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--g700);font-weight:500}
+input[type=range]{width:100%;accent-color:var(--ink);height:28px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{font:500 11px var(--body);letter-spacing:.14em;padding:12px 18px;border:1px solid var(--g300);background:#fff;cursor:pointer;min-height:44px}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.big{font-family:var(--display);font-weight:300;font-size:clamp(3rem,7vw,5.2rem);line-height:1;margin:14px 0 8px;font-variant-numeric:tabular-nums}
+.calc-out dl{margin:28px 0;border-top:1px solid rgba(255,255,255,.14)}
+.calc-out dl div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:.95rem}
+.calc-out dt{color:var(--g400)}
+.calc-out dd{font-variant-numeric:tabular-nums}
+.calc-out .note{font-size:.8rem;color:var(--g400);margin-top:auto;padding-top:18px}
+@media(max-width:900px){.calc-grid{grid-template-columns:1fr}}
+
 .who{padding:110px 0;background:var(--bone)}
 .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
 .who-grid h4{font-family:var(--display);font-weight:400;font-size:1.5rem;margin:14px 0 10px}
@@ -99,10 +139,10 @@ header::after{content:"";position:absolute;inset:0;background:linear-gradient(18
 
 .work{padding:110px 0}
 .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
-.thumbs a{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--g200)}
-.thumbs img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.thumbs a{position:relative;overflow:hidden;aspect-ratio:16/11;background:var(--g200);border:1px solid var(--g200)}
+.thumbs img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .8s}
 .thumbs a:hover img{transform:scale(1.04)}
-.thumbs span{position:absolute;left:16px;bottom:14px;color:#fff;font-size:10px;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.thumbs span{position:absolute;left:0;right:0;bottom:0;padding:12px 16px;background:rgba(11,11,11,.72);color:#fff;font-size:10px;letter-spacing:.24em;text-transform:uppercase}
 
 .faq{padding:110px 0;background:var(--bone)}
 .faq .container{max-width:900px}
@@ -148,15 +188,15 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
 </nav>
 
 <header>
-  <img class="bg" src="../images/work/hero-desktop.jpg" alt="Costa Careyes">
+  <img class="bg" src="../booking-page/blog/media/alberca.jpg" alt="Infinity pool of a luxury villa on the Pacific coast at dusk">
   <div class="hero-in">
     <div class="container">
       <p class="hero-eyebrow"><span class="en">2027 Season · Limited</span><span class="es">Temporada 2027 · Limitado</span></p>
       <h1 class="hero-title">2027</h1>
       <p class="hero-sub"><span class="en">High season is here. Make sure your property's next bookings come to you, not to a portal.</span><span class="es">La temporada alta ya llegó. Haz que las próximas reservas de tu propiedad lleguen a ti, no a un portal.</span></p>
       <div class="hero-actions">
-        <a href="#strategy" class="btn btn-light"><span class="en">Booking Strategy · $300</span><span class="es">Estrategia de reservas · $300</span></a>
-        <a href="#reserve" class="btn btn-line"><span class="en">Reserve a 2027 slot</span><span class="es">Aparta tu lugar 2027</span></a>
+        <a href="#calc" class="btn btn-light"><span class="en">Calculate what portals cost you</span><span class="es">Calcula cuánto te cuestan los portales</span></a>
+        <a href="#offers" class="btn btn-line"><span class="en">See the 2027 offers</span><span class="es">Ver las ofertas 2027</span></a>
       </div>
     </div>
   </div>
@@ -175,9 +215,52 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
   </div>
 </section>
 
+
+<section class="calc" id="calc">
+  <div class="container">
+    <p class="label"><span class="en">Step 1 · Do the math</span><span class="es">Paso 1 · Haz la cuenta</span></p>
+    <h2 class="heading"><span class="en">How much do portals take from your villa every year?</span><span class="es">¿Cuánto se llevan los portales de tu villa cada año?</span></h2>
+    <div class="calc-grid">
+      <form class="calc-in" id="calcForm" autocomplete="off" onsubmit="return false">
+        <div class="field">
+          <div class="field-top"><label for="rate"><span class="en">Nightly rate</span><span class="es">Tarifa por noche</span></label><b id="vRate">$900</b></div>
+          <input type="range" id="rate" min="100" max="5000" step="50" value="900">
+        </div>
+        <div class="field">
+          <div class="field-top"><label for="nights"><span class="en">Nights booked per month</span><span class="es">Noches reservadas al mes</span></label><b id="vNights">12</b></div>
+          <input type="range" id="nights" min="1" max="30" step="1" value="12">
+        </div>
+        <div class="field">
+          <div class="field-top"><label><span class="en">Portal commission</span><span class="es">Comisión del portal</span></label></div>
+          <div class="chips" id="comm" role="group" aria-label="Portal commission">
+            <button type="button" data-c="15" aria-pressed="true">15%</button>
+            <button type="button" data-c="18" aria-pressed="false">18%</button>
+            <button type="button" data-c="20" aria-pressed="false">20%</button>
+          </div>
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <div class="field-top"><label for="shift"><span class="en">Bookings you could move to direct</span><span class="es">Reservas que podrías pasar a directas</span></label><b id="vShift">25%</b></div>
+          <input type="range" id="shift" min="5" max="60" step="5" value="25">
+        </div>
+      </form>
+      <div class="calc-out" aria-live="polite">
+        <p class="label" style="color:var(--g400)"><span class="en">Paid in commissions per year</span><span class="es">Pagas en comisiones al año</span></p>
+        <p class="big" id="rComm">$19,440</p>
+        <dl>
+          <div><dt><span class="en">Kept by moving bookings direct</span><span class="es">Te quedas pasando reservas a directas</span></dt><dd id="rSave">$4,860 / yr</dd></div>
+          <div><dt><span class="en">Direct Booking Strategy</span><span class="es">Estrategia de reservas directas</span></dt><dd>$300 USD</dd></div>
+          <div><dt><span class="en">Pays for itself after</span><span class="es">Se paga sola con</span></dt><dd id="rPay">1 booking</dd></div>
+        </dl>
+        <a href="#strategy" class="btn btn-light"><span class="en">Step 2 · Get my direct booking plan</span><span class="es">Paso 2 · Quiero mi plan de reservas directas</span></a>
+        <p class="note"><span class="en">USD estimate based on your inputs. Portals bring new guests too; this only counts the bookings you could realistically win back: repeat guests, referrals and people who already search for your villa by name.</span><span class="es">Estimación en USD con tus números. Los portales también traen huéspedes nuevos; esto solo cuenta las reservas que puedes recuperar: huéspedes que repiten, recomendados y gente que ya busca tu villa por su nombre.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="offers" id="offers">
   <div class="container">
-    <p class="label"><span class="en">The offers</span><span class="es">Las ofertas</span></p>
+    <p class="label"><span class="en">Step 2 · The offers</span><span class="es">Paso 2 · Las ofertas</span></p>
     <h2 class="heading"><span class="en">Two ways to start the season.</span><span class="es">Dos formas de empezar la temporada.</span></h2>
 
     <div class="offers-grid">
@@ -239,9 +322,9 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
     <p class="label"><span class="en">Recent work</span><span class="es">Trabajo reciente</span></p>
     <h2 class="heading"><span class="en">The properties we've worked with.</span><span class="es">Propiedades con las que hemos trabajado.</span></h2>
     <div class="thumbs">
-      <a href="/#work"><img src="../images/work/copal.webp" alt="Casa Copal" loading="lazy"><span>Casa Copal</span></a>
-      <a href="/#work"><img src="../images/work/tauro.webp" alt="Casa Tauro" loading="lazy"><span>Casa Tauro</span></a>
-      <a href="/#work"><img src="../images/work/triton.webp" alt="Villas Tritón" loading="lazy"><span>Villas Tritón</span></a>
+      <a href="/#work"><img src="../images/work/copal.webp" alt="Casa Copal website by WD Studio" loading="lazy"><span>Casa Copal</span></a>
+      <a href="/#work"><img src="../images/work/tauro.webp" alt="Casa Tauro website by WD Studio" loading="lazy"><span>Casa Tauro</span></a>
+      <a href="/#work"><img src="../images/work/triton.webp" alt="Villas Tritón Careyes website by WD Studio" loading="lazy"><span>Villas Tritón</span></a>
     </div>
   </div>
 </section>
@@ -306,6 +389,31 @@ document.querySelectorAll('[data-pay]').forEach(a=>a.addEventListener('click',e=
   e.preventDefault();
   window.open(STRIPE[a.dataset.pay]||WHATSAPP,'_blank','noopener');
 }));
+
+
+// Calculadora de comisiones
+(function(){
+  const $=id=>document.getElementById(id);
+  let comm=15;
+  const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+  function paint(){
+    const rate=+$('rate').value, nights=+$('nights').value, shift=+$('shift').value/100;
+    const es=html.dataset.lang==='es';
+    const yearly=rate*nights*12, paid=yearly*comm/100, save=paid*shift;
+    const perBooking=rate*3*comm/100; // estancia típica de 3 noches
+    const n=Math.max(1,Math.ceil(300/Math.max(perBooking,1)));
+    $('vRate').textContent=usd(rate); $('vNights').textContent=nights; $('vShift').textContent=Math.round(shift*100)+'%';
+    $('rComm').textContent=usd(paid);
+    $('rSave').textContent=usd(save)+(es?' / año':' / yr');
+    $('rPay').textContent=n+(es?(n===1?' reserva directa':' reservas directas'):(n===1?' direct booking':' direct bookings'));
+  }
+  ['rate','nights','shift'].forEach(id=>$(id).addEventListener('input',paint));
+  document.querySelectorAll('#comm button').forEach(b=>b.addEventListener('click',()=>{
+    comm=+b.dataset.c; document.querySelectorAll('#comm button').forEach(x=>x.setAttribute('aria-pressed',x===b));paint();
+  }));
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',paint));
+  paint();
+})();
 
 const left=Math.max(SLOTS_TOTAL-SLOTS_TAKEN,0);
 document.getElementById('slots').innerHTML=
