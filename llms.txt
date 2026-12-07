@@ -1,0 +1,41 @@
+# WD Studio
+
+> WD Studio (wdstudio.agency) is a design and development studio for luxury properties, founded in 2019 by Diego Larios. It builds custom websites, direct booking systems, photography and film, and AI assistants for villas, hotels and developments worldwide. Projects from $1,200 USD at a fixed scope. Contact: diego@wdstudio.agency.
+
+## Services
+
+- Design, development and SEO: fully custom sites for villas, hotels and developments, no templates or page builders.
+- Booking, CRM and integrations: direct booking systems, inquiry management, payments; owners keep the guest relationship and the commission.
+- Photography and film: architectural, lifestyle and aerial work.
+- AI and automation: bilingual assistants that qualify inquiries and answer at any hour.
+
+## Selected work
+
+- Casa Copal, Costa Careyes — https://casa-copal.com
+- Nautilus, Careyes — https://nautiluscareyes.com
+- Villas Tritón, Careyes — https://villastritoncareyes.com
+- Casa Candelabros — https://casa-candelabros.com
+- Pacific Luxury Villas — https://pacificluxuryvillas.com
+- Casa Tauro, Costa Careyes — https://casatauro.com
+
+## Booking Page (product)
+
+- [Booking Page](https://wdstudio.agency/booking-page/) / [English](https://wdstudio.agency/booking-page/en/): a direct booking page for a vacation rental — calendar with seasons, card payments straight to the owner's Stripe account, Spanish and English, no commission per booking. From 14,900 MXN per year.
+- [Direct booking strategy for luxury villas · 2027](https://wdstudio.agency/2027/)
+
+## Blog: direct booking for vacation rental hosts
+
+- [Reservas directas: tus huéspedes de Airbnb, con tus reglas](https://wdstudio.agency/booking-page/blog/cuanto-cuesta-una-reserva-en-mexico/)
+- [La comisión de Airbnb en 2026: lo que cuesta una reserva](https://wdstudio.agency/booking-page/blog/cuanto-cuesta-una-reserva-por-portal/)
+- [Política de cancelación de Airbnb: qué elegir y qué decides tú](https://wdstudio.agency/booking-page/blog/politica-de-cancelacion-airbnb-y-la-tuya/)
+- [Sincronizar calendario de Airbnb y Booking sin doble reserva](https://wdstudio.agency/booking-page/blog/sincronizar-calendario-airbnb-booking/)
+- [Tarifa de Airbnb en México: el 16 % para anfitriones](https://wdstudio.agency/booking-page/blog/tarifa-de-airbnb-mexico-16/)
+- [Airbnb cancellation policy: what to pick and what you decide](https://wdstudio.agency/booking-page/en/blog/airbnb-cancellation-policy-and-your-own/)
+- [Airbnb host fee in Mexico: the 16% explained for owners](https://wdstudio.agency/booking-page/en/blog/airbnb-host-fee-mexico-16/)
+- [Sync your Airbnb calendar with Booking, no double bookings](https://wdstudio.agency/booking-page/en/blog/sync-airbnb-booking-calendar/)
+- [Direct booking for returning Airbnb guests, on your rules](https://wdstudio.agency/booking-page/en/blog/what-a-booking-really-costs-in-mexico/)
+- [The Airbnb host fee in 2026: what a booking really costs](https://wdstudio.agency/booking-page/en/blog/what-a-platform-booking-really-costs/)
+
+## About the founder
+
+- Diego Larios — https://diegolarios.com/
