@@ -387,6 +387,8 @@ footer{padding:56px 0 34px;border-top:1px solid var(--g200)}
 .franja-codigo{margin-top:10px;font-size:.92rem;line-height:1.5;color:var(--verde-claro,#8FD9C4);max-width:46ch}
 .franja-codigo b{color:#fff;font-weight:600}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo-2027.css">
 </head>
 <body>
 
@@ -450,7 +452,7 @@ footer{padding:56px 0 34px;border-top:1px solid var(--g200)}
       <div class="franja-texto">
         <p class="label">Si ya lo tienes claro</p>
         <p class="franja-titulo">Elige plan y tu página puede estar en línea hoy.</p>
-        <p class="franja-codigo" data-codigo hidden>Con tu código de lanzamiento, el año sale en <b>$13,410&nbsp;MXN</b>: pagas nueve meses en lugar de diez. El descuento se aplica solo al llegar al pago.</p>
+        <p class="franja-codigo" data-codigo hidden>Con tu código de lanzamiento, el año sale en <b>$715&nbsp;USD</b> (se cobran $13,410&nbsp;MXN): pagas nueve meses en lugar de diez. El descuento se aplica solo al llegar al pago.</p>
       </div>
       <div class="franja-botones">
         <a class="btn btn-solid" href="alta/" data-pago="ano">Contratar el año</a>
@@ -660,14 +662,16 @@ footer{padding:56px 0 34px;border-top:1px solid var(--g200)}
       <div class="planes">
         <div class="plan">
           <p class="label">Mensual</p>
-          <p class="cifra" id="p-mes">$1,490 MXN</p>
+          <p class="cifra" id="p-mes">$79 USD</p>
           <small>al mes, se cancela cuando quieras</small>
+          <small class="cobro">Se cobra en pesos: $1,490 MXN</small>
           <a class="btn btn-ghost" href="alta/" data-pago="mes">Empezar</a>
         </div>
         <div class="plan destacado">
           <p class="label">Anual · pagas diez meses</p>
-          <p class="cifra" id="p-ano">$14,900 MXN</p>
-          <small id="p-ano-nota">al año · ahorras $2,980 MXN</small>
+          <p class="cifra" id="p-ano">$795 USD</p>
+          <small id="p-ano-nota">al año · ahorras $159 USD</small>
+          <small class="cobro">Se cobra en pesos: $14,900 MXN</small>
           <a class="btn btn-line" href="alta/" data-pago="ano">Empezar</a>
         </div>
       </div>
@@ -1068,14 +1072,11 @@ footer{padding:56px 0 34px;border-top:1px solid var(--g200)}
     /* Con el código de moneda detrás. El símbolo corto no basta: 79 dólares y
        1.481 pesos salen los dos como «$…», y en la caja del precio es justo
        donde nadie debería tener que adivinar cuál está viendo. */
-    $('p-mes').textContent = conv ? moneda(precio(MES_MXN, est.mon), est.mon, L)
-                                  : moneda(MES_MXN, 'MXN', 'es-MX');
-    $('p-ano').textContent = conv ? moneda(precio(ANO_MXN, est.mon), est.mon, L)
-                                  : moneda(ANO_MXN, 'MXN', 'es-MX');
-    var ahorro = MES_MXN * 12 - ANO_MXN;
-    $('p-ano-nota').textContent = 'al año · ahorras ' + (conv
-      ? moneda(precio(ahorro, est.mon), est.mon, L)
-      : moneda(ahorro, 'MXN', 'es-MX'));
+    /* Las cajas de precio van siempre en dólares, fijos: $79 y $795. El cobro
+       se hace en pesos y eso se dice debajo de cada precio. */
+    $('p-mes').textContent = '$79 USD';
+    $('p-ano').textContent = '$795 USD';
+    $('p-ano-nota').textContent = 'al año · ahorras $159 USD';
 
     var base = 'Esta cuenta sólo mide las reservas que ya llegarían a ti: huéspedes que '
       + 'repiten, recomendados, gente que te escribe. Un portal sí trae clientes nuevos, y '

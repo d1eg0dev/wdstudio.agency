@@ -1,0 +1,115 @@
+/* Estilo 2027 · WD Studio
+   Va encima de la hoja que trae cada página: sólo cambia el aspecto.
+   Fondo casi negro, hueso cálido, titulares en Inter Tight y etiquetas en mono. */
+:root{
+  --ink:#0E0E0D; --paper:#F2F0EB; --bone:#E9E6DF;
+  --verde:#0E0E0D; --verde-oscuro:#2A2A27; --verde-palido:#E2DED5;
+  --verde-hondo:#0E0E0D; --verde-tinta:#0E0E0D;
+  --g900:#171716; --g800:#262624; --g700:#3A3833; --g500:#6B675F; --g400:#8F8B83;
+  --g300:#D3CEC4; --g200:#DDD8CF;
+  --display:'Inter Tight','Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --body:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+body{background:var(--paper);font-weight:400}
+
+/* Tipografía */
+.label,.campo .label,.pie-col h3,.comp thead th,.media figcaption{
+  font-family:var(--mono);font-size:12px;letter-spacing:.08em;font-weight:400;color:var(--g500)}
+h1.display{font-family:var(--display);font-weight:500;font-size:clamp(3rem,8vw,7.2rem);
+  line-height:.94;letter-spacing:-.045em;max-width:14ch}
+h2.heading{font-family:var(--display);font-weight:500;font-size:clamp(2.4rem,5vw,4.6rem);
+  line-height:.98;letter-spacing:-.04em;max-width:16ch}
+.sub{font-family:var(--body);font-style:normal;font-weight:400;font-size:clamp(1.1rem,1.8vw,1.4rem);
+  line-height:1.45;color:var(--g700)}
+.cifra{font-family:var(--display);font-weight:500;letter-spacing:-.04em}
+.valor h3,.pie-nombre{font-family:var(--display);font-weight:500;letter-spacing:-.02em}
+ol.pasos li::before,.faq summary::after{font-family:var(--mono);font-size:13px}
+.remate{font-family:var(--display);font-weight:500;letter-spacing:-.02em;border-left-color:var(--ink)}
+
+/* Botones: mono, esquinas suaves */
+.btn{font-family:var(--mono);font-size:12px;letter-spacing:.08em;border-radius:8px;padding:15px 22px}
+.btn-solid{background:var(--ink);color:var(--paper)}
+.btn-solid:hover{background:#2A2A27}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.chips button{font-family:var(--mono);letter-spacing:.06em;border-radius:999px}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink)}
+
+/* Barra superior oscura */
+nav:not(.pie-col){background:rgba(14,14,13,.92);border-bottom:1px solid #2A2A27;color:var(--paper)}
+.nav-logo{font-family:var(--display);font-size:17px;letter-spacing:-.01em;text-transform:none;font-weight:600}
+.nav-logo span{color:var(--g400);font-weight:400}
+.nav-link{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:#D8D4CC}
+.nav-link:hover{color:#fff}
+.nav-cta{font-family:var(--mono);font-size:12px;letter-spacing:.06em;background:var(--paper);
+  color:var(--ink);border-color:var(--paper);border-radius:8px}
+.nav-cta:hover{background:#fff;color:var(--ink)}
+nav:not(.pie-col) a{color:inherit}
+nav:not(.pie-col) a.nav-cta{color:var(--ink)}
+
+/* Portada oscura sobre la foto */
+.hero{background:var(--ink);color:var(--paper)}
+.hero::after{background:linear-gradient(100deg,rgba(14,14,13,.94) 0%,rgba(14,14,13,.78) 48%,
+  rgba(14,14,13,.35) 82%,rgba(14,14,13,.2) 100%)}
+.hero .label{color:var(--g400)}
+.hero .sub,.hero p.lead{color:#D8D4CC}
+.hero .btn-solid{background:var(--paper);color:var(--ink)}
+.hero .btn-solid:hover{background:#fff}
+.hero .btn-ghost{border-color:var(--paper);color:var(--paper)}
+.hero .btn-ghost:hover{background:var(--paper);color:var(--ink)}
+@media(max-width:700px){
+  .hero::after{background:linear-gradient(180deg,rgba(14,14,13,.9),rgba(14,14,13,.7))}
+}
+
+/* Bloques oscuros */
+.dark,.franja-rapida,.plan.destacado{background:var(--ink);color:var(--paper)}
+.dark .label,.franja-rapida .label,.plan.destacado .label{color:var(--g400)}
+.franja-titulo{font-family:var(--display);font-weight:500;letter-spacing:-.02em}
+.franja-codigo{color:#D8D4CC}
+.franja-rapida .btn-solid,.plan.destacado .btn-solid,.dark .btn-solid{background:var(--paper);color:var(--ink)}
+.franja-rapida .btn-ghost,.dark .btn-ghost{border-color:var(--paper);color:var(--paper)}
+.franja-rapida .btn-ghost:hover,.dark .btn-ghost:hover{background:var(--paper);color:var(--ink)}
+.plan.destacado .btn-line{border-color:var(--paper);color:var(--paper)}
+.plan.destacado .btn-line:hover{background:var(--paper);color:var(--ink)}
+
+/* Fondos claros, sin trama */
+.bone{background:var(--bone)}
+.plan{background:var(--paper)}
+.planes{border-radius:14px;overflow:hidden}
+.veinte,.media,.reel-video{border-radius:12px;overflow:hidden}
+
+/* Acentos que antes eran verdes */
+.valor h3 svg{stroke:var(--ink)}
+.comp thead th:last-child{color:var(--ink)}
+.comp td.gana{background:var(--verde-palido);box-shadow:inset 3px 0 0 var(--ink)}
+.comp td.gana::before{color:var(--ink)}
+.pie-correo{color:var(--ink);border-bottom-color:currentColor}
+.reel-idioma,.reel-sonido{border-radius:8px}
+.reel-idioma button,.reel-sonido{font-family:var(--mono);letter-spacing:.06em}
+.reel-idioma button[aria-pressed=true],.reel-sonido{background:var(--ink);border-color:var(--ink)}
+.reel-sonido:hover{background:#2A2A27;border-color:#2A2A27}
+
+/* Precio: dólares grandes, el cobro en pesos dicho claro */
+.plan small.cobro{margin-top:6px;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em}
+
+/* Pie oscuro */
+footer{background:var(--ink);color:#D8D4CC;border-top:0}
+.pie-nombre{color:var(--paper)}
+.pie-col a,.pie-pagos{color:#D8D4CC}
+.pie-col a:hover,.pie a:hover{color:#fff}
+.pie-linea,.derechos small,.pie-pagos.tenue{color:var(--g400)}
+.pie-correo{color:var(--paper)}
+.derechos{border-top-color:#2A2A27}
+
+/* Celular */
+@media(max-width:860px){
+  .nav-cta{padding:9px 12px;white-space:nowrap}
+}
+@media(max-width:760px){
+  .comp tbody th{width:auto;padding-right:0}
+}
+@media(max-width:480px){
+  .nav-logo span{display:none}
+  .nav-cta{font-size:11px;letter-spacing:.04em;padding:8px 10px}
+}
